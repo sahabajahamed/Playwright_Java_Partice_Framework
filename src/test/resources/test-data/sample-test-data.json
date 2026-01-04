@@ -1,0 +1,33 @@
+{
+  "users": {
+    "validUser": {
+      "username": "tomsmith",
+      "password": "SuperSecretPassword!"
+    },
+    "invalidUser": {
+      "username": "invalid_user",
+      "password": "invalid_pass"
+    }
+  },
+  "devices": [
+    {
+      "name": "iPhone 14",
+      "type": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "iPad Pro",
+      "type": "tablet",
+      "width": 1024,
+      "height": 1366
+    },
+    {
+      "name": "desktop",
+      "type": "desktop",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
+
